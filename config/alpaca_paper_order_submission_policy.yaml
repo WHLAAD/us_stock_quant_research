@@ -1,0 +1,8 @@
+safety:
+  allow_paper_account_read: true
+  allow_paper_trading: true
+  allow_order_execution: false
+  allow_live_trading: false
+scope:
+  auto_approve_strategy_target_orders: true
+  use_kronos_overlay: false
